@@ -80,4 +80,4 @@ Eurostat (short-term business statistics, national accounts, balance of payments
 
 ## License and contact
 
-MIT License. Silvio Pokorni, [@silviopokorniES](https://github.com/silviopokorniES). Issues: https://github.com/silviopokorniES/Ekonomski-semafori/issues
+MIT License. Silvio Pokorni, [@spokorni](https://github.com/spokorni). Issues: https://github.com/spokorni/Ekonomski-semafori/issues
